@@ -1,6 +1,6 @@
-# Welcome to the Project Wiki!
+# Roo Commander Wiki
 
-This wiki contains documentation synced from the main repository.
+> Roo Commander helps developers using Roo Code manage complex software projects by orchestrating specialized AI agents within VS Code, improving structure, context management, and task delegation.
 
 ## Top Level Guides:
 
@@ -14,6 +14,3 @@ This wiki contains documentation synced from the main repository.
 * 08_Community_Contributing/
 * 09_Reference/
 * [README](README)
-* [test1](test1)
-* [test3 no fm](test3-no-fm)
-* subdir/

@@ -46,8 +46,4 @@
 * **09 Reference**
   * [01 Glossary](09_Reference/01_Glossary)
   * [02 Full Mode List](09_Reference/02_Full_Mode_List)
-* **subdir**
-  * [test2](subdir/test2)
 * [README](README)
-* [test1](test1)
-* [test3 no fm](test3-no-fm)
