@@ -1,3 +1,5 @@
+> **🚧 Work in Progress:** The IntelliManage features described in this section are currently under development and not yet available for general use. This documentation reflects planned functionality.
+
 # Using IntelliManage: Setting Up & Using GitHub Integration
 
 ## 1. Introduction / Goal 🎯

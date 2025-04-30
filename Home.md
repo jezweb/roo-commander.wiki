@@ -1,5 +1,3 @@
-# Roo Commander Wiki
-
 # Roo Commander Knowledge Base: README
 
 ## 1. Introduction / Purpose 🎯
